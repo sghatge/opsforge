@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/portfolio/repo-card.svg" width="520" alt="opsforge bespoke project visual">
+<img src="assets/linkedin/07-opsforge-operating-model.svg" width="720" alt="opsforge bespoke project visual — OPSFORGE LinkedIn showcase">
 
 **INDEPENDENT ENGINEERING PORTFOLIO · OPSFORGE**
 
