@@ -11,6 +11,9 @@ from resilience_module import render_resilience
 st.set_page_config(page_title="OPSFORGE | AI Operations Command Centre", page_icon="🛡️", layout="wide", initial_sidebar_state="expanded")
 HERO_IMAGE = "https://thumbs.wbm.im/pw/medium/c7251a6cb58068b11a9cf1163e793a48.jpg"
 
+# OPSFORGE_CHAPTER_ART: chapter visual shared with GitHub README and LinkedIn asset
+st.image("https://raw.githubusercontent.com/sghatge/opsforge/main/assets/linkedin/07-opsforge-operating-model.svg", use_container_width=True, caption="OPSFORGE chapter visual · independent portfolio prototype")
+
 st.markdown("""
 <style>
 .block-container {padding-top:1.5rem;padding-bottom:3rem;max-width:1440px}
