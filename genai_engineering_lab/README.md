@@ -51,6 +51,6 @@ Open `http://127.0.0.1:8000/docs` for the interactive API schema. Endpoints incl
 
 ## Sample content and evaluation
 
-- `sample_knowledge.md`: synthetic knowledge base for retrieval experiments.
+- `sample_knowledge.md`: synthetic knowledge base for retrieval experiments.\n- [Deployment guide](DEPLOYMENT.md): Streamlit Community Cloud and local API instructions.
 - `evaluation/golden_set.json`: 30 starter questions with expected evidence keywords.
 - `tests/test_core.py`: deterministic unit tests for the policy and retrieval baseline.
