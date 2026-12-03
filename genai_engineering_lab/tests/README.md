@@ -1,0 +1,1 @@
+Run tests from this directory: `PYTHONPATH=. python -m unittest discover -s tests -v`. The core tests validate chunking, retrieval ranking, heuristic injection detection, tool allowlisting, external-action blocking, retrieval metrics and cost arithmetic.
