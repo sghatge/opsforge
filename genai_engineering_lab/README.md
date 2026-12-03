@@ -38,3 +38,19 @@ This is a portfolio starter, not a production-ready enterprise service. The init
 5. Authentication, tenant isolation, rate limits, CI evaluation gates and deployment hardening.
 
 See [six-week build plan](../docs/GENAI_ENGINEERING_LAB_PLAN.md).
+
+## Run the API
+
+Install the same requirements, then from the repository root:
+
+```bash
+uvicorn api:app --app-dir genai_engineering_lab --reload
+```
+
+Open `http://127.0.0.1:8000/docs` for the interactive API schema. Endpoints include health, in-memory indexing, retrieval, tool-policy checks, simulated external-action checks and token-cost estimation. The API index is process-local and resets when the server restarts.
+
+## Sample content and evaluation
+
+- `sample_knowledge.md`: synthetic knowledge base for retrieval experiments.
+- `evaluation/golden_set.json`: 30 starter questions with expected evidence keywords.
+- `tests/test_core.py`: deterministic unit tests for the policy and retrieval baseline.
