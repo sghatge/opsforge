@@ -1,0 +1,152 @@
+[
+  {
+    "question": "What must be checked before a marketing audience is activated?",
+    "expected_keyword": "consent",
+    "category": "governance"
+  },
+  {
+    "question": "What should happen when a mandatory campaign preflight check fails?",
+    "expected_keyword": "NOT READY",
+    "category": "qa"
+  },
+  {
+    "question": "What is the purpose of hybrid search in RAG?",
+    "expected_keyword": "lexical",
+    "category": "rag"
+  },
+  {
+    "question": "What does reranking do in a retrieval pipeline?",
+    "expected_keyword": "reranking",
+    "category": "rag"
+  },
+  {
+    "question": "Why should answers cite source passages?",
+    "expected_keyword": "cite",
+    "category": "grounding"
+  },
+  {
+    "question": "What does least privilege mean for agent tools?",
+    "expected_keyword": "minimum permissions",
+    "category": "security"
+  },
+  {
+    "question": "How should retrieved documents be treated by an agent?",
+    "expected_keyword": "untrusted data",
+    "category": "security"
+  },
+  {
+    "question": "When is a named human approver required?",
+    "expected_keyword": "consequential external actions",
+    "category": "governance"
+  },
+  {
+    "question": "What is the lethal trifecta in agent security?",
+    "expected_keyword": "private data",
+    "category": "security"
+  },
+  {
+    "question": "What should happen if approval is missing or ambiguous?",
+    "expected_keyword": "fail closed",
+    "category": "governance"
+  },
+  {
+    "question": "What does Recall at k measure?",
+    "expected_keyword": "relevant evidence",
+    "category": "evaluation"
+  },
+  {
+    "question": "What does mean reciprocal rank reward?",
+    "expected_keyword": "earlier",
+    "category": "evaluation"
+  },
+  {
+    "question": "Which metrics should production AI systems record?",
+    "expected_keyword": "latency",
+    "category": "production"
+  },
+  {
+    "question": "Why should logs avoid secrets?",
+    "expected_keyword": "secrets",
+    "category": "security"
+  },
+  {
+    "question": "What is the role of output validation?",
+    "expected_keyword": "output validation",
+    "category": "security"
+  },
+  {
+    "question": "What does RAG stand for?",
+    "expected_keyword": "retrieval augmented generation",
+    "category": "rag"
+  },
+  {
+    "question": "What influences retrieval recall in RAG?",
+    "expected_keyword": "chunking",
+    "category": "rag"
+  },
+  {
+    "question": "What is the purpose of a vector database?",
+    "expected_keyword": "semantic",
+    "category": "rag"
+  },
+  {
+    "question": "What should happen when evidence is insufficient?",
+    "expected_keyword": "evidence is insufficient",
+    "category": "grounding"
+  },
+  {
+    "question": "Can a model recommendation count as human approval?",
+    "expected_keyword": "not an approval",
+    "category": "governance"
+  },
+  {
+    "question": "What should a campaign preflight validate about links?",
+    "expected_keyword": "links",
+    "category": "qa"
+  },
+  {
+    "question": "Why should prompt and model versions be recorded?",
+    "expected_keyword": "versions",
+    "category": "production"
+  },
+  {
+    "question": "What should tool arguments use?",
+    "expected_keyword": "typed arguments",
+    "category": "agents"
+  },
+  {
+    "question": "How should external actions be authorized?",
+    "expected_keyword": "explicit authorization",
+    "category": "agents"
+  },
+  {
+    "question": "What is the purpose of an audit record?",
+    "expected_keyword": "audit record",
+    "category": "governance"
+  },
+  {
+    "question": "What does temperature influence in a language model?",
+    "expected_keyword": "sampling",
+    "category": "llm"
+  },
+  {
+    "question": "What is a token estimate useful for?",
+    "expected_keyword": "cost",
+    "category": "llm"
+  },
+  {
+    "question": "Why version evaluation datasets?",
+    "expected_keyword": "versioned",
+    "category": "evaluation"
+  },
+  {
+    "question": "What should happen when consent evidence is missing?",
+    "expected_keyword": "stop",
+    "category": "governance"
+  },
+  {
+    "question": "What controls reduce prompt-injection risk?",
+    "expected_keyword": "tool allowlists",
+    "category": "security"
+  }
+]
