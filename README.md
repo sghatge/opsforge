@@ -178,3 +178,14 @@ Deployment instructions: [docs/STREAMLIT_DEPLOYMENT.md](docs/STREAMLIT_DEPLOYMEN
 - [Governance CI check](.github/workflows/repository-governance.yml)
 
 The governance workflow checks the presence of core project documents and rejects a tracked real `.env` file. The existing unit-test workflows remain separate and continue to run the project test suites.
+
+
+## GenAI Engineering Lab
+
+A six-week build-first learning environment covering LLM foundations, evidence-backed RAG, governed agents, evaluation, AI security and production engineering.
+
+- [GenAI Engineering Lab application and setup](genai_engineering_lab/README.md)
+- [Six-week engineering plan and acceptance criteria](docs/GENAI_ENGINEERING_LAB_PLAN.md)
+- Streamlit entrypoint: `genai_engineering_lab/app.py` (deploy this path from Streamlit Community Cloud, branch `genai-engineering-lab`).
+
+The initial release uses a transparent lexical retrieval baseline and simulated tools. It does not execute external actions and must not be used with confidential or production data.

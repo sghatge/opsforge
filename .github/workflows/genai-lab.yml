@@ -1,0 +1,27 @@
+name: GenAI Engineering Lab CI
+on:
+  push:
+    paths:
+      - "genai_engineering_lab/**"
+      - ".github/workflows/genai-lab.yml"
+  pull_request:
+    paths:
+      - "genai_engineering_lab/**"
+      - ".github/workflows/genai-lab.yml"
+  workflow_dispatch:
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Install app dependencies
+        run: python -m pip install -r genai_engineering_lab/requirements.txt
+      - name: Compile Python modules
+        run: python -m compileall -q genai_engineering_lab
+      - name: Run core tests
+        env:
+          PYTHONPATH: genai_engineering_lab
+        run: python -m unittest discover -s genai_engineering_lab/tests -v
